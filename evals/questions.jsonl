@@ -1,0 +1,7 @@
+{"q": "What was Blinkit's adjusted EBITDA in Q2FY27?", "expect_tool": "kpis|get_dataset", "expect_text": ["184"]}
+{"q": "How concentrated is the market by HHI in FY26?", "expect_tool": "kpis|get_dataset", "expect_text": ["3,665|3665|3664"]}
+{"q": "At what store throughput does Blinkit break even on EBITDA?", "expect_tool": "throughput_regression", "expect_text": ["7.9"]}
+{"q": "If AOV rises to 600, what are breakeven orders per store per day?", "expect_tool": "unit_economics", "expect_text": ["1,0|10|9"]}
+{"q": "Can Blinkit stay profitable at 5,000 stores?", "expect_tool": "blinkit_forecast", "expect_text": ["5,000|5000"]}
+{"q": "When will Instamart reach breakeven scale if it grows 6% a quarter?", "expect_tool": "instamart_breakeven", "expect_text": ["quarter"]}
+{"q": "What is Zepto's dark store count and is it reported or estimated?", "expect_tool": "get_dataset", "expect_text": ["1,139|1139", "reported"]}

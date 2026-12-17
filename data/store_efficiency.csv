@@ -1,0 +1,6 @@
+player,quarter,orders_per_store_per_day,value_type,source
+Zepto,Q4FY26,2140,reported,Zepto updated DRHP / DAM Capital via Business Today
+Blinkit,Q4FY26,1425,estimate,DAM Capital estimate via Business Today
+Instamart,Q4FY26,1093,estimate,DAM Capital estimate via Business Today
+Instamart,Q2FY27,1192,reported,Swiggy Q2 FY27 via Inc42
+Blinkit,Q2FY27,1671,derived,398.9M orders (ClickPost calc) / 92 days / avg of 2443 and 2751 stores

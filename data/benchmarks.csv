@@ -1,0 +1,18 @@
+metric,value,unit,value_type,source
+metro_breakeven_orders_low,1200,orders/store/day,estimate,Redseer Jan 2026 via ClickPost
+metro_breakeven_orders_high,1250,orders/store/day,estimate,Redseer Jan 2026 via ClickPost
+ubs_breakeven_orders_low,1400,orders/store/day,estimate,UBS via ClickPost
+ubs_breakeven_orders_high,1500,orders/store/day,estimate,UBS via ClickPost
+zepto_breakeven_orders,3000,orders/store/day,estimate,DAM Capital via Business Today
+blinkit_aov_nov,525,INR/order,derived,ClickPost calc Q2 FY27
+instamart_aov_gov,710,INR/order,derived,ClickPost calc Q2 FY27
+store_setup_cost_low,45,INR lakh,estimate,UBS via Apparel Resources
+store_setup_cost_high,60,INR lakh,estimate,UBS via Apparel Resources
+blinkit_store_target_mar27,3500,stores,guidance,Eternal Q2 FY27
+blinkit_store_target_mar28,5000,stores,guidance,Eternal Q2 FY27
+blinkit_ltm_ebitda_target_pct,5.5,% of NOV,guidance,Eternal (5-6% long-term)
+instamart_breakeven_annual_nov,60000,INR crore,guidance,Swiggy Q2 FY27 via Inc42
+zepto_fy26_revenue,22624,INR crore,reported,Zepto UDRHP
+zepto_fy26_net_loss,5905,INR crore,reported,Zepto UDRHP
+blinkit_fy26_revenue,37779,INR crore,reported,Eternal letter
+instamart_fy26_revenue,3859,INR crore,reported,Eternal letter

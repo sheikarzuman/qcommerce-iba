@@ -1,0 +1,17 @@
+player,quarter,period_end,nov_cr,gov_cr,adj_ebitda_cr,dark_stores,contribution_margin_pct_gov,value_type,source
+Blinkit,Q2FY25,2024-09-30,4928,,,,,reported,Eternal Q2 FY26 shareholder letter (YoY base) via PTI/The Week
+Blinkit,Q3FY25,2024-12-31,6020,,-103,,,reported,Eternal Q3 FY26 letter via Storyboard18 / Inc42
+Blinkit,Q4FY25,2025-03-31,7362,,-178,1301,,reported,Eternal Q4 FY26 letter via Inc42 (stores = 2243 - 942 added in FY26)
+Blinkit,Q1FY26,2025-06-30,9203,,-162,1544,,derived,NOV backed out from Q2FY26 QoQ +27% and Q1FY27 YoY +86%; stores = 1816 - 272; EBITDA via Inc42
+Blinkit,Q2FY26,2025-09-30,11679,,-156,1816,,reported,Eternal Q2 FY26 shareholder letter via Business Standard / Inc42
+Blinkit,Q3FY26,2025-12-31,13300,,4,2027,,reported,Eternal Q3 FY26 shareholder letter via Storyboard18 / Outlook Business
+Blinkit,Q4FY26,2026-03-31,14386,,37,2243,,reported,Eternal Q4 FY26 shareholder letter via Inc42
+Blinkit,Q1FY27,2026-06-30,17132,,102,2443,,reported,Eternal Q1 FY27 shareholder letter via Business Today
+Blinkit,Q2FY27,2026-09-30,20940,,184,2751,,reported,Eternal Q2 FY27 shareholder letter via Inc42 / CIOL
+Instamart,Q4FY25,2025-03-31,,,,,-5.6,reported,Swiggy Q1 FY27 letter (CM peak loss) via Inc42
+Instamart,Q1FY26,2025-06-30,4188,5656,,,,derived,Backed out from Q1FY27 YoY growth (GOV +39.8%; NOV +38.9%)
+Instamart,Q2FY26,2025-09-30,4892,7024,,,,derived,Backed out from Q2FY27 YoY growth (GOV +31.4%; NOV +34.8%)
+Instamart,Q4FY26,2026-03-31,5675,7883,-858,1143,-1.8,reported,NOV & stores: Eternal FY26 comparison via Business Today; EBITDA: Swiggy via Inc42 (Eternal letter cites -1009); GOV derived from Q1FY27 QoQ +0.3%
+Instamart,Q1FY27,2026-06-30,5817,7907,-778,1171,-0.2,reported,Swiggy Q1 FY27 shareholder letter via Goodreturns / Inc42
+Instamart,Q2FY27,2026-09-30,6594,9230,-895,1240,-1.0,reported,Swiggy Q2 FY27 shareholder letter via Inc42 / ClickPost
+Zepto,Q4FY26,2026-03-31,8134,,-1248,1139,,reported,Zepto updated DRHP via Business Today / Inc42
