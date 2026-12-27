@@ -8,6 +8,8 @@ Built for *Introduction to Business Analytics* (MBA, Amrita School of Business) 
 
 **[▶ Open the live dashboard](https://sheikarzuman.github.io/qcommerce-iba/)** (runs in your browser; the first load can take a minute)
 
+**[Source code on GitHub](https://github.com/sheikarzuman/qcommerce-iba)**
+
 ![Forecast](reports/figures/05_blinkit_forecast.png)
 
 ## Key findings (data to Q2 FY27 / Sep 2026)
