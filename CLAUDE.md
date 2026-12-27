@@ -6,6 +6,7 @@ IBA portfolio project: India quick-commerce market analytics + Claude tool-use a
 - `data/*.csv`: source of truth. Every row MUST have `value_type` (reported | derived | estimate | guidance | forecast | model_forecast) and `source`. Never add a number without both.
 - `src/qcom/`: `data` (loaders), `metrics` (descriptive), `models` (regression, forecast, unit economics, Monte Carlo), `tools` (LLM tool registry + JSON schemas), `agent` (Claude loop + offline fallback), `api` (FastAPI).
 - `app/streamlit_app.py`: dashboard. `notebooks/build_notebook.py` generates `analysis.ipynb`; edit the builder, not the .ipynb.
+- `index.html`: GitHub Pages dashboard (stlite). It lists the app's source and data files by path; update that list when adding a module or dataset. Never put an API key in it.
 
 ## Commands
 - Install: `pip install -e ".[dev]"`

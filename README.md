@@ -6,6 +6,8 @@ Built for *Introduction to Business Analytics* (MBA, Amrita School of Business) 
 > Blinkit, Zepto and Swiggy Instamart, now joined by Amazon Now and Flipkart Minutes, are racing to open dark stores.
 > **Does scale actually buy profitability, and can Blinkit's 5,000-store plan stay profitable?**
 
+**[▶ Open the live dashboard](https://sheikarzuman.github.io/qcommerce-iba/)** (runs in your browser; the first load can take a minute)
+
 ![Forecast](reports/figures/05_blinkit_forecast.png)
 
 ## Key findings (data to Q2 FY27 / Sep 2026)
@@ -31,6 +33,7 @@ src/qcom/
   agent.py            Claude tool-use agent + offline fallback      (AI layer)
   api.py              FastAPI: /kpis /forecast /unit-economics /ask
 app/streamlit_app.py  interactive dashboard (7 tabs, sliders, "Ask the analyst")
+index.html            live dashboard for GitHub Pages (runs the Streamlit app in the browser via stlite)
 notebooks/analysis.ipynb   the full analytical narrative, executed
 evals/                LLMOps eval set: tool-selection + grounded-number checks
 tests/                10 pytest tests (data provenance, models, tools, API)
@@ -66,6 +69,8 @@ python evals/run_evals.py                    # agent evals
 Without an API key the agent falls back to a deterministic keyword router, so the dashboard and tests run offline. The eval set targets the LLM mode; the offline router passes 4 of 7.
 
 ## The AI analyst
+
+The live web dashboard always uses the offline keyword router, because an API key in a public page would be exposed. Run the app locally with a key for the full agent.
 
 The agent cannot quote numbers from memory. It must call tools (`kpis`, `get_dataset`, `throughput_regression`, `blinkit_forecast`, `unit_economics`, `instamart_breakeven`, `market_scenarios`), and the system prompt makes it label each figure as reported, estimate or forecast. That design suits client-facing analytics, where a hallucinated number costs trust. `evals/` checks both tool choice and whether the answer contains the right grounded figure.
 

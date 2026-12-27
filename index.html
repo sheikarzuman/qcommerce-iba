@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>India Quick-Commerce War: dashboard</title>
+    <meta name="description" content="Interactive analytics dashboard on India's 10-minute delivery market." />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.16.0/build/stlite.css" />
+    <style>
+      #loading { font: 16px/1.5 system-ui, sans-serif; max-width: 34rem; margin: 20vh auto 0; padding: 0 1rem; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div id="loading">
+        <h1>⚡ The Quick-Commerce War</h1>
+        <p>Loading the dashboard. Python runs inside your browser, so the first visit can take a minute.</p>
+        <noscript>This dashboard needs JavaScript.</noscript>
+      </div>
+    </div>
+    <!-- GitHub Pages is static hosting: stlite runs app/streamlit_app.py in the browser.
+         The files below are the same ones the local app uses, so there is no second copy. -->
+    <script type="module">
+      import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.16.0/build/stlite.js";
+
+      const paths = [
+        "app/streamlit_app.py",
+        ...["__init__", "agent", "data", "metrics", "models", "tools"].map((m) => `src/qcom/${m}.py`),
+        ...["ad_spend", "annual_order_share", "benchmarks", "dark_store_network_oct2026",
+            "market_size", "quarterly_financials", "store_efficiency"].map((d) => `data/${d}.csv`),
+      ];
+
+      mount(
+        {
+          entrypoint: "app/streamlit_app.py",
+          requirements: ["pandas", "numpy", "statsmodels", "plotly"],
+          files: Object.fromEntries(paths.map((p) => [p, { url: new URL(p, document.baseURI).href }])),
+          streamlitConfig: { "client.toolbarMode": "viewer", "theme.base": "light", "theme.primaryColor": "#E8A317" },
+        },
+        document.getElementById("root"),
+      );
+    </script>
+  </body>
+</html>
